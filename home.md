@@ -25,7 +25,7 @@ Establishing simple-to-approach extensibility and cooperation with other systems
 In fact, multiple complementary or alternative applications in multiple languages may have to cooperate in one workspace to get the user what s/he wants. For instance, a probe process written in MATLAB should be able to take shape selection information from the map GUI, and provide an HTML control updated with a D3.js javascript visualization. 
 
 # dev environment setup and startup
-
+Download Anaconda 3 v2.3 or newer for your platform. You don't need admin to install it.
 ```
 conda create -n cspov python=3.4 anaconda
 source activate cspov
