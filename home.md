@@ -16,7 +16,7 @@ By smartly buffering into OpenGL the right subset tiles of a huge (up to 22000x2
 
 Later experiments will include using GLSL (shading language) to allow real-time adjustments, enhancements and combinations of bands to be rendered in realtime. 
 
-Once we have a stable and useful system, we can look at porting the engine to other target systems, e.g. Web/mobile/tablet.
+Once we have a stable and useful system of applications/scripts/plugins, we can consider porting or bridging the engine and tools to other target systems, e.g. Web/mobile/tablet.
 
 # methodology
 
