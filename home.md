@@ -1,3 +1,7 @@
+# CSPOV? huh?
+
+It's a working title. Community Satellite Persistence of Vision? Presenter of Variables?
+
 # purpose
 
 This is a moon-shot standalone rapid prototype for fluidly presenting meteorological imagery - specifically large-scale datasets like AHI/ABI/AMI - in combination with other sources. It should be immediately approachable to the novice, sufficient in accuracy for real analysis exercises, and free for use and modification by the community.
