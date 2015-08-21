@@ -1,6 +1,6 @@
 # purpose
 
-This is a moon-shot standalone prototype for fluidly learning AxI imagery science in combination with other sources. 
+This is a moon-shot standalone rapid prototype for fluidly learning AxI imagery science in combination with other sources. 
 
 Ultimately, this should make use of the capability of modern multiplatform OpenGL (including WebGL at some point) to provide full-resolution imagery manipulation, animation, and combination in a classroom setting.
 
