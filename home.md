@@ -14,6 +14,9 @@ Later experiments will include using GLSL (shading language) to allow real-time 
 
 Once we have a stable and useful system, we can look at porting the engine to other target systems, e.g. Web/mobile/tablet.
 
+# methodology
+
+The initial prototyping is done in Anaconda Python 3 using PyQt4 and PyOpenGL. This is a stable, science-oriented, modular and modern development environment available for Windows, Mac and Linux.
 
 # dev environment setup and startup
 
