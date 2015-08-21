@@ -27,7 +27,7 @@ Establishing simple-to-approach extensibility and cooperation with other systems
 ```
 conda create -n cspov python=3.4 anaconda
 source activate cspov
-conda install netCDF4 h5py pyopengl vispy gdal
+conda install netCDF4 h5py pyopengl vispy gdal pyproj
 export PYTHONPATH=/path/to/CSPOV/py
 python -m cspov
 ```
