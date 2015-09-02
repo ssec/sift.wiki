@@ -6,3 +6,12 @@ This is 8192x4096 mercator-projected AHI GeoTIFF time steps for all 16 bands at 
 Ultimately these will get loaded into a workspace of mmap-compatible flat binary files. 
 
 
+# test procedures
+
+For now, dirt simple 
+
+```
+cd cspov/py
+python -m cspov  # show shadedrelief.jpg on map
+MERC=$HOME/Data/CSPOV/2015_07_14_195/0400/HS_H08_20150714_0400_B03_FLDK_R20.merc.tif VERBOSITY=3 python -m cspov  # show single mercator-projected TIF image using GlooRGBTiles on a layer
+```
