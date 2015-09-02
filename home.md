@@ -37,3 +37,5 @@ conda install netCDF4 h5py pyopengl vispy gdal pyproj
 export PYTHONPATH=/path/to/CSPOV/py
 python -m cspov
 ```
+
+Developer info is [here](developer-info)
