@@ -21,4 +21,8 @@ For now, dirt simple
     python -m cspov  # show shadedrelief.jpg on map
     # show single mercator-projected TIF image using GlooRGBTiles on a layer
     MERC=$HOME/Data/CSPOV/2015_07_14_195/0400/HS_H08_20150714_0400_B03_FLDK_R20.merc.tif VERBOSITY=3 python -m cspov
+    # animation test using a stack of merc tiffs
+    TIFF_GLOB='/path/to/CSPOV/2015_07_14_195/0?00/HS*_B03_*merc.tif' RANGE=0,1.2 VERBOSITY=3 python -m cspov  # use 'a' key to toggle 10fps animation loop
+
+
     
