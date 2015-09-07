@@ -8,7 +8,7 @@ Goal is a modern, easy-to-use, intuitive GUI application that rewards experiment
 All use cases must be scriptable
 
 
-# model, workspace, document, view
+# model has workspace, view has GPU, behaviors control use cases between them
 
 - Model (VisDoc) owns metadata and user-created content like enhancement settings
 - Model provides instruction lists e.g. LayerDrawingPlan as delegate to View
