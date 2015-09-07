@@ -10,12 +10,17 @@ All use cases must be scriptable
 
 # model, workspace, document, view
 
-- Model (document) owns metadata
-- Model provides instruction lists e.g. LayerDrawingPlan
-- Workspace owns the data
-- Workspace determines what part of it goes to the GPU (LayerRepFactory)
-- Control has Behaviors which mediate 
+- Model (VisDoc) owns metadata and user-created content like enhancement settings
+- Model provides instruction lists e.g. LayerDrawingPlan as delegate to View
+- Workspace caches the bulk data and can offer different sections of it on demand
+- Control has Behaviors which mediate between UI and Model
 - View owns the GPU, and all of the Programs it runs
+- View has a LayerRepFactory which takes data from workspace with instructions from document to create LayerRep 
 
 Adding a file:
-
+- UserAddsFileToDoc behavior is activated and presents a dialog
+- Dialog offers preview information enough for user to decide what to load
+- UAFTD adds file and layer specification to VizDoc
+- VizDoc tells Workspace to ingest the file and return a coarse image
+- Workspace returns when a coarse representation is available, and queues background loading of image pyramid (which will then cause a signal back to the document)
+- VizDoc has 
