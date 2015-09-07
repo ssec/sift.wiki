@@ -26,6 +26,13 @@ Entities can be copied between them, or between multiple documents, preferably i
 
 
 # Shape
-- a geographic 
+- a geographic area (for starters Shapely-compatible wkt/wkb) which the user has selected
+- represented for raster Dataset space as a mask against all or part of the Dataset, for Probe purposes
+
+# Probe
+- is the configuration of a tool (possibly an external helper process) which provides information about the contents of a Dataset or Datasets being selected by a Shape
+- has zero or one ProbeRep which performs the calculations desired and updates the GUI. ExtProbeRep is an external process providing HTML, HTMLProbeRep sends HTML to a probe panel, MatplotlibProbeRep uses Matplotlib in a panel, VispyProbeRep uses Vispy canvas.
+
+
 
 
