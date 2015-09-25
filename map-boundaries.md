@@ -6,7 +6,16 @@ This page describes how coastlines are incorporated in to CSPOV. This is current
 Dependencies added for this functionality:
 
  - pyshp
- - GSHHG Shapefiles (see below)
+ - Natural Earth or GSHHG Shapefiles (see below)
+
+Natural Earth
+-------------
+
+[Natural Earth](http://www.naturalearthdata.com/)
+
+> Natural Earth is a public domain map dataset available at 1:10m, 1:50m, and 1:110 million scales. Featuring tightly integrated vector and raster data, with Natural Earth you can make a variety of visually pleasing, well-crafted maps with cartography or GIS software.
+
+Natural Earth provides a lot of different shapefiles at different resolutions for GIS data (rivers, political boundaries, railroad tracks, etc). Their border shapefiles also include more information about what each shape is actually for compared to GSHHG. This should make it easier in the future to add labels for countries.
 
 GSHHG Shapefiles
 ----------------
@@ -28,7 +37,3 @@ Simple MPL Plot
 
 ![simple_shape_plot](https://gitlab.ssec.wisc.edu/rayg/CSPOV/uploads/1f8d715b802352e9d6a88442c1abc624/simple_shape_plot.png)
 
-Natural Earth
--------------
-
-[Natural Earth](http://www.naturalearthdata.com/) needs to be researched as a better solution to GSHHG.
