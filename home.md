@@ -33,8 +33,7 @@ Download Anaconda 3 v2.3 or newer for your platform. You don't need admin to ins
 ```
 conda create -n cspov python=3.4 anaconda
 source activate cspov
-conda install netCDF4 h5py pyopengl gdal pyproj
-# 20150925: note that conda vispy is not acceptable due to bleeding-edging developer wound
+conda install netCDF4=1.1.9 h5py=2.5.0 pyopengl=3.1.1a1 gdal=2.0.0 pyproj=1.9.4 numpy=1.9.3
 pip install git+https://github.com/vispy/vispy.git@65edc3245aaf1e2e55d60d9c3c4abb68564b5972
 export PYTHONPATH=/path/to/CSPOV/py
 python -m cspov
