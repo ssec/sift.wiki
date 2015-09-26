@@ -35,7 +35,7 @@ conda create -n cspov python=3.4 anaconda
 source activate cspov
 conda install netCDF4 h5py pyopengl gdal pyproj
 # 20150925: note that conda vispy is not acceptable due to bleeding-edging developer wound
-pip install git+https://github.com/vispy/vispy.git@v0.4.0
+pip install git+https://github.com/vispy/vispy.git@65edc3245aaf1e2e55d60d9c3c4abb68564b5972
 export PYTHONPATH=/path/to/CSPOV/py
 python -m cspov
 ```
