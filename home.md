@@ -40,3 +40,15 @@ python -m cspov
 ```
 
 Developer info is [here](developer-info)
+
+# Viper01 Development Setup
+
+1. Download and install Anaconda3 64-bit for Windows
+2. Download and install git 64-bit for Windows
+3. Open "Git CMD", "mkdir Repos", "cd Repos", "mkdir Git", "cd Git"
+4. Follow development environment instructions above except use "Git CMD" to download the vispy source (anaconda pip doesn't support git prefix). Then install vispy from anaconda terminal by changing directories and running "python setup.py install". Also instead of gdal 2.0 do "conda install gdal=1.11.2".
+5. Run "git clone https://gitlab.ssec.wisc.edu/rayg/CSPOV.git"
+6. Run "git checkout -b develop origin/develop"
+7. Use "Git Bash" to SSH in to ash and port forward test data from /delta to /c/Users/guamadmin/test_data
+8. In the anaconda terminal change to the CSPOV git checkout, then to the "py" directory, and run "python setup.py develop".
+9. Run "python -m cspov -vvv --glob-pattern C:\Users\guamadmin\test_data\0??0\HS*B02*merc.tif".
