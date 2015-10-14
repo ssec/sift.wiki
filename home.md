@@ -35,8 +35,9 @@ conda create -n cspov python=3.4 anaconda
 source activate cspov
 conda install netCDF4=1.1.9 h5py=2.5.0 pyopengl=3.1.1a1 gdal=2.0.0 pyproj=1.9.4 numpy=1.9.3
 pip install git+https://github.com/vispy/vispy.git@65edc3245aaf1e2e55d60d9c3c4abb68564b5972
+pip install pyshp
 export PYTHONPATH=/path/to/CSPOV/py
-python -m cspov
+python -m cspov --glob-pattern /path/to/files/????/HS*B02*.tif
 ```
 
 Developer info is [here](developer-info)
