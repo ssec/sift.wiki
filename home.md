@@ -52,3 +52,20 @@ Developer info is [here](developer-info)
 7. Use "Git Bash" to SSH in to ash and port forward test data from /delta to /c/Users/guamadmin/test_data
 8. In the anaconda terminal change to the CSPOV git checkout, then to the "py" directory, and run "python setup.py develop".
 9. Run "python -m cspov -vvv --glob-pattern C:\Users\guamadmin\test_data\0??0\HS*B02*merc.tif".
+
+# Viper02 Production Setup
+
+1. Download and install Anaconda 64-bit for Windows with Python 3.4
+
+    a. Register Python 3.4 as the system python
+
+2. Open Anaconda Command Prompt and create an Anaconda subenvironment and activate it:
+
+    conda create -n cspov python=3.4 anaconda
+    activate cspov
+
+3. Install CSPOV and its dependencies:
+
+    conda install -c http://larch.ssec.wisc.edu/channels/cspov cspov
+
+4. Create easy update and run scripts on the desktop...TODO.
