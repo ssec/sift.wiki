@@ -34,6 +34,16 @@ To build the CSPOV package run:
 
 The `-c ...` is required for building CSPOV so that it can find the required libraries like `pyshp`. If this command is successful the path to the `.tar.bz2` file it creates will be listed near the bottom. The path is usually something like `C:\Anaconda3\conda-bld\win-64\cspov-...tar.bz2`. This file can then be uploaded to the appropriate platform directory on the larch channel. Make sure to update the index (described in the earlier section). The build should be repeated on any platform that requires it (64-bit Windows and 64-bit OSX).
 
+Note for Windows the easiest thing to do is to use two instances of the "Git Bash" program. The first to set up a port forward (background ssh could probably be done in one terminal):
+
+    ssh -L 7122:larch:22 <user>@ash.ssec.wisc.edu
+
+Then the second to upload the file:
+
+    scp -P 7122 cspov-...tar.bz2 <user>@localhost:/var/apache/larch/htdocs/channels/win-64/
+
+Note you'll still have to update the index in some other way (not sure if there is an easy way to do it directly from Windows).
+
 Installing the Conda Package
 ----------------------------
 
