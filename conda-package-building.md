@@ -62,14 +62,16 @@ Temporary Windows Desktop Scripts
 
 Hopefully I can find a more automatic way of doing this but for now to make Windows updating and installation easier you need to manually create two scripts (technically shortcuts that run a command). To create a script that runs and already installed CSPOV:
 
-    1. Right click on the desktop, go to "New", and choose "Shortcut".
-    2. For location type:
+1. Right click on the desktop, go to "New", and choose "Shortcut".
+2. For location type:
 
         cmd.exe "/c activate cspov && python -m cspov && pause && deactivate"
 
-    3. Click Next and name the shortcut "Run CSPOV" and click Finish.
-    4. Double click the icon to run it.
+3. Click Next and name the shortcut "Run CSPOV" and click Finish.
+4. Double click the icon to run it.
 
 To create a script that updates CSPOV (must be installed already) follow the above steps but for location put:
 
     cmd.exe "/c activate cspov && conda update -y -f -c http://larch.ssec.wisc.edu/channels/cspov cspov && pause && deactivate"
+
+This update script should then be named `Update CSPOV`.
