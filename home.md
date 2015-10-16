@@ -78,12 +78,12 @@ Developer info is [here](developer-info)
 
 2. Run the following to install CSPOV and its dependencies (mid-CSPOV/SIFT rename):
 
-    conda create -n sift python=3.4 anaconda
-    source activate sift
-    conda install -c http://larch.ssec.wisc.edu/channels/cspov cspov
+        conda create -n sift python=3.4 anaconda
+        source activate sift
+        conda install -c http://larch.ssec.wisc.edu/channels/cspov cspov
 
 3. Run the program by running:
 
-    python -m cspov
+        python -m cspov
 
 There are other command line options for loading geotiffs automatically or changing other defaults, use `-h` to see them. NOTE: You must run `source activate sift` every time before running `python -m cspov`.
