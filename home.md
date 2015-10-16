@@ -70,3 +70,20 @@ Developer info is [here](developer-info)
     conda install -c http://larch.ssec.wisc.edu/channels/cspov cspov
 
 4. Create easy update and run scripts on the desktop...TODO.
+
+
+# Mac Production Installation
+
+1. Install Anaconda for 64-bit Mac with Python 3.4 (Google "Download Anaconda" to find download and installation instructions). Make sure that after installation you can do "which python" in the terminal and it returns the Anaconda path. This may require temporary or permanent PATH manipulation.
+
+2. Run the following to install CSPOV and its dependencies (mid-CSPOV/SIFT rename):
+
+    conda create -n sift python=3.4 anaconda
+    source activate sift
+    conda install -c http://larch.ssec.wisc.edu/channels/cspov cspov
+
+3. Run the program by running:
+
+    python -m cspov
+
+There are other command line options for loading geotiffs automatically or changing other defaults, use `-h` to see them. NOTE: You must run `source activate sift` every time before running `python -m cspov`.
