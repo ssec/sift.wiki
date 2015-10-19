@@ -28,17 +28,20 @@ Establishing simple-to-approach extensibility and cooperation with other program
 
 In fact, multiple complementary or alternative applications in multiple languages may have to cooperate in one workspace to get the user what s/he wants. For instance, a probe process written in MATLAB should be able to take shape selection information from the map GUI, and provide an HTML control updated with a D3.js javascript visualization. 
 
-# dev environment setup and startup
-Download Anaconda 3 v2.3 or newer for your platform. You don't need admin to install it.
-```
-conda create -n cspov python=3.4 anaconda
-source activate cspov
-conda install netCDF4=1.1.9 h5py=2.5.0 pyopengl=3.1.1a1 gdal=2.0.0 pyproj=1.9.4 numpy=1.9.3
-pip install git+https://github.com/vispy/vispy.git@65edc3245aaf1e2e55d60d9c3c4abb68564b5972
-pip install pyshp
-export PYTHONPATH=/path/to/CSPOV/py
-python -m cspov --glob-pattern /path/to/files/????/HS*B02*.tif
-```
+# Development Environment Setup
+
+Download Anaconda 3 v2.3 or newer for your platform. You don't need admin to install it. If you have not already, clone the CSPOV repository and checkout the develop branch. Then run the following:
+
+    conda create -n sift python=3.4 anaconda
+    source activate sift
+    conda install netCDF4=1.1.9 h5py=2.5.0 pyopengl=3.1.1a1 gdal=2.0.0 pyproj=1.9.4 numpy=1.9.3
+    conda install -c http://larch.ssec.wisc.edu/channels/cspov pyshp vispy
+    cd /path/to/CSPOV/py
+    python setup.py develop
+    cd ~
+    python -m cspov --glob-pattern /path/to/files/????/HS*B02*.tif
+
+Note that the version of vispy on larch is from commit `65edc3245aaf1e2e55d60d9c3c4abb68564b5972`.
 
 Developer info is [here](developer-info)
 
@@ -54,7 +57,11 @@ Developer info is [here](developer-info)
 8. In the anaconda terminal change to the CSPOV git checkout, then to the "py" directory, and run "python setup.py develop".
 9. Run "python -m cspov -vvv --glob-pattern C:\Users\guamadmin\test_data\0??0\HS*B02*merc.tif".
 
-# Viper02 Production Setup
+# Windows 7 64-bit Production Setup
+
+1. Build a USB drive installer and run it by following the instructions in the repository `install_scripts/win-64/README`. (David Hoese has an already built drive)
+
+or:
 
 1. Download and install Anaconda 64-bit for Windows with Python 3.4
 
@@ -62,15 +69,22 @@ Developer info is [here](developer-info)
 
 2. Open Anaconda Command Prompt and create an Anaconda subenvironment and activate it:
 
-    conda create -n cspov python=3.4 anaconda
-    activate cspov
+    conda create -n sift python=3.4 anaconda
+    activate sift
 
-3. Install CSPOV and its dependencies:
+3. Install SIFT and its dependencies:
 
     conda install -c http://larch.ssec.wisc.edu/channels/cspov cspov
 
-4. Create easy update and run scripts on the desktop...TODO.
+4. Run from any command prompt:
 
+    activate sift
+    python -m cspov -w C:\Users\<user>\sift_workspace
+
+5. Update from any command prompt:
+
+    activate sift
+    conda update -c http://larch.ssec.wisc.edu/channels/cspov cspov
 
 # Mac Production Installation
 
