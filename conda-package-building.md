@@ -40,7 +40,7 @@ Note for Windows the easiest thing to do is to use two instances of the "Git Bas
 
 Then the second to upload the file:
 
-    scp -P 7122 cspov-...tar.bz2 <user>@localhost:/var/apache/larch/htdocs/channels/win-64/
+    scp -P 7122 cspov-...tar.bz2 <user>@localhost:/var/apache/larch/htdocs/channels/cspov/win-64/
 
 Note you'll still have to update the index in some other way (not sure if there is an easy way to do it directly from Windows).
 
