@@ -79,7 +79,9 @@ or:
 4. Run from any command prompt:
 
     activate sift
-    python -m cspov -w C:\Users\<user>\sift_workspace
+    python -m cspov -w C:\Users\<user>\sift_workspace -s 64
+    
+    This runs SIFT using a maximum cache size of 64 Gigabytes. The default is 256GB. 
 
 5. Update from any command prompt:
 
@@ -98,6 +100,8 @@ or:
 
 3. Run the program by running:
 
-        python -m cspov
+        python -m cspov -w $HOME/sift_workspace -s 64
+
+    This runs SIFT using a maximum cache size of 64 Gigabytes. The default is 256GB. Minimum size is 8GB.
 
 There are other command line options for loading geotiffs automatically or changing other defaults, use `-h` to see them. NOTE: You must run `source activate sift` every time before running `python -m cspov`.
