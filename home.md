@@ -1,6 +1,6 @@
 # CSPOV? huh?
 
-It's a working title. Community Satellite Persistence of Vision? Presenter of Variables?
+CSPOV was the working title for SIFT.
 
 # purpose
 
