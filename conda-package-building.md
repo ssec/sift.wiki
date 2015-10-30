@@ -33,6 +33,15 @@ Prior to doing a build edit three files with the version number, then update the
     vi ./conda-recipe/cspov/meta.yaml py/setup.py py/cspov/ui/pov_main.ui
     (cd py/cspov/ui/; ./build.sh)
 
+Commit those changes to develop: 
+
+    git commit -a -m 'preparation for v#.#.#'
+    git tag -a v#.#.# -m 'v#.#.#'
+    git push origin develop
+    git push origin v#.#.#
+
+@rayg should merge the tag into master afterward.
+
 To build the CSPOV package run:
 
     `conda build -c http://larch.ssec.wisc.edu/channels/cspov conda-recipe/cspov`
