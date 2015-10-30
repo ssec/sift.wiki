@@ -1,3 +1,7 @@
+Consider this DEPRECATED as it doesn't represent the actual state of the application. It may be more relevant for version 1.5 or 2.0 of the application, in order to clean up the code.
+
+ 
+
 Goal is a modern, easy-to-use, intuitive GUI application that rewards experimentation. 
 
 - Model has Facets representing different (and somewhat orthogonal) ways of manipulating the doc:  ModelAsModeOfAccess, e.g. DocumentAsLayerStack
