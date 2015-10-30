@@ -28,9 +28,16 @@ Before building packages you must have "conda-build" installed in your conda roo
 
     conda install conda-build
 
+Prior to doing a build edit three files with the version number, then update the UI generated code.
+
+    vi ./conda-recipe/cspov/meta.yaml py/setup.py py/cspov/ui/pov_main.ui
+    (cd py/cspov/ui/; ./build.sh)
+
 To build the CSPOV package run:
 
-    conda build -c http://larch.ssec.wisc.edu/channels/cspov conda-recipe/cspov
+    `conda build -c http://larch.ssec.wisc.edu/channels/cspov conda-recipe/cspov`
+
+Note the location that the package tar ball is placed during the build.
 
 The `-c ...` is required for building CSPOV so that it can find the required libraries like `pyshp`. If this command is successful the path to the `.tar.bz2` file it creates will be listed near the bottom. The path is usually something like `C:\Anaconda3\conda-bld\win-64\cspov-...tar.bz2`. This file can then be uploaded to the appropriate platform directory on the larch channel. Make sure to update the index (described in the earlier section). The build should be repeated on any platform that requires it (64-bit Windows and 64-bit OSX).
 
