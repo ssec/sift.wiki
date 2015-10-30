@@ -44,7 +44,7 @@ Commit those changes to develop:
 
 To build the CSPOV package run:
 
-    `conda build -c http://larch.ssec.wisc.edu/channels/cspov conda-recipe/cspov`
+    conda build -c http://larch.ssec.wisc.edu/channels/cspov conda-recipe/cspov
 
 Note the location that the package tar ball is placed during the build.
 
