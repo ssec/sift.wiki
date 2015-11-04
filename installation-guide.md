@@ -1,0 +1,88 @@
+Installation Guide
+==================
+
+The following sections describe how to install SIFT and its dependencies using the Anaconda Python Environment. SIFT should work on Windows, Mac, and Linux as long as there are no problems installing the dependencies on those systems. SIFT is written entirely in Python so it should theoretically work on any platform that python is written. However, SIFT relies heavily on GPU (video card) processing via PyOpenGL and vispy which may make installation difficult on some platforms and systems.
+
+Note that SIFT is currently dependent on a specific version of the `vispy` library because of its current rapid state of development. The instructions below will install a version of vispy specifically built to work with SIFT.
+
+Developer information can be found [here](developer-info).
+
+Development Environment Setup
+-----------------------------
+
+Download Anaconda 3 v2.3 or newer for your platform. You don't need admin to install it. If you have not already, clone the CSPOV repository and checkout the develop branch. Then run the following:
+
+    conda create -n sift python=3.4 anaconda
+    source activate sift
+    conda install netCDF4=1.1.9 h5py=2.5.0 pyopengl=3.1.1a1 gdal=1.11.2 pyproj=1.9.4 numpy=1.9.3 rasterio==0.24.0 pyqt==4.10.4
+    conda install -c http://larch.ssec.wisc.edu/channels/cspov pyshp vispy
+    cd /path/to/CSPOV/py
+    python setup.py develop
+    cd ~
+    python -m cspov -vvv -w /path/to/workspace
+
+Note that the version of vispy on larch is from commit `65edc3245aaf1e2e55d60d9c3c4abb68564b5972`.
+
+Windows Development Setup
+-------------------------
+
+1. Download and install Anaconda3 64-bit for Windows
+2. Download and install git 64-bit for Windows
+3. Open "Git CMD", "mkdir Repos", "cd Repos", "mkdir Git", "cd Git"
+4. Follow development environment instructions above except use "Git CMD" to download the vispy source (anaconda pip doesn't support git prefix). Then install vispy from anaconda terminal by changing directories and running "python setup.py install". Also instead of gdal 2.0 do "conda install gdal=1.11.2".
+5. Run "git clone https://gitlab.ssec.wisc.edu/rayg/CSPOV.git"
+6. Run "git checkout -b develop origin/develop"
+7. Use "Git Bash" to SSH in to ash and port forward test data from /delta to /c/Users/guamadmin/test_data
+8. In the anaconda terminal change to the CSPOV git checkout, then to the "py" directory, and run "python setup.py develop".
+9. Run "python -m cspov -vvv --glob-pattern C:\Users\guamadmin\test_data\0??0\HS*B02*merc.tif".
+
+Windows 7 64-bit Production Setup
+---------------------------------
+
+1. Build a USB drive installer and run it by following the instructions in the repository `install_scripts/win-64/README`. (David Hoese has an already built drive)
+
+or:
+
+1. Download and install Anaconda 64-bit for Windows with Python 3.4
+
+    a. Register Python 3.4 as the system python
+
+2. Open Anaconda Command Prompt and create an Anaconda subenvironment and activate it:
+
+    conda create -n sift python=3.4 anaconda
+    activate sift
+
+3. Install SIFT and its dependencies:
+
+    conda install -c http://larch.ssec.wisc.edu/channels/cspov cspov
+
+4. Run from any command prompt:
+
+    activate sift
+    python -m cspov -w C:\Users\<user>\sift_workspace -s 64
+    
+    This runs SIFT using a maximum cache size of 64 Gigabytes. The default is 256GB. 
+
+5. Update from any command prompt:
+
+    activate sift
+    conda update -c http://larch.ssec.wisc.edu/channels/cspov cspov
+
+Mac Production Installation
+---------------------------
+
+1. Install Anaconda for 64-bit Mac with Python 3.4 (Google "Download Anaconda" to find download and installation instructions). Make sure that after installation you can do "which python" in the terminal and it returns the Anaconda path. This may require temporary or permanent PATH manipulation.
+
+2. Run the following to install CSPOV and its dependencies (mid-CSPOV/SIFT rename):
+
+        conda create -n sift python=3.4 anaconda
+        source activate sift
+        conda install -c http://larch.ssec.wisc.edu/channels/cspov cspov
+
+3. Run the program by running:
+
+        python -m cspov -w $HOME/sift_workspace -s 64
+
+    This runs SIFT using a maximum cache size of 64 Gigabytes. The default is 256GB. Minimum size is 8GB.
+
+There are other command line options for loading geotiffs automatically or changing other defaults, use `-h` to see them. NOTE: You must run `source activate sift` every time before running `python -m cspov`.
