@@ -86,3 +86,21 @@ Mac Production Installation
     This runs SIFT using a maximum cache size of 64 Gigabytes. The default is 256GB. Minimum size is 8GB.
 
 There are other command line options for loading geotiffs automatically or changing other defaults, use `-h` to see them. NOTE: You must run `source activate sift` every time before running `python -m cspov`.
+
+Linux Production Installation
+-----------------------------
+
+1. Install Anaconda 2.3 for Python 3.4. Download it [here](https://repo.continuum.io/archive/Anaconda3-2.3.0-Linux-x86_64.sh).
+2. Run the following commands once the `conda` command is properly in your PATH:
+
+    conda create -n sift python=3.4 anaconda
+    activate sift
+    conda install -c http://larch.ssec.wisc.edu/channels/cspov cspov
+
+3. Run SIFT by calling the following command (must have environment active):
+
+    python -m cspov -vv -w /path/to/workspace
+
+Note that the workspace will grow in size up to 250GB by default. See the `-s` flag to limit this.
+
+Follow the instructions on the [testing](testing) page for information on downloading test data.
