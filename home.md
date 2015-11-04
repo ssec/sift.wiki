@@ -54,13 +54,19 @@ In fact, multiple complementary or alternative applications in multiple language
 
 Personnel
 ---------
+
 Jordan Gerth: Program Manager / Software Testing / Forecast Trainer
+
 Kathy Strabala, Scott Lindstrom, Tim Schmit: Forecast Trainers / Software Testing
 
 William Straka III, Jessica Braun, Graeme Martin: Software Testing
 
+
 Ray Garcia: Architect / Programmer
+
 Dave Hoese: Programmer / Software Packaging / Data Wrangling
+
 Eva Schiffer: Programmer / UI Design
+
 Code Phillips: Data Wrangling
 
