@@ -3,10 +3,19 @@ SIFT
 
 Satellite Information Familiarization Tool (SIFT) was designed by the SSEC to support scientists during forecaster training events. It provides a graphical interface for visualization and basic analysis of geostationary satellite data.
 
-Wiki Table of Contents
-----------------------
+Table of Contents
+-----------------
 
-TODO
+1. [Installation Guide](installation-guide)
+2. [Conda Package Building](conda-package-building)
+3. [Developer Information](developer-info)
+4. [Document Model](document-model)
+5. [File Reprojection](gdal-reprojection)
+6. [Map Boundaries](map-boundaries)
+7. [Tile Management (design)](tile-management)
+8. [Functionality Requirements](requirements)
+9. [Testing (Outdated)](testing)
+10. [Vocabulary](architectural-vocabulary)
 
 CSPOV? huh?
 -----------
