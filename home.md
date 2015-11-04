@@ -1,14 +1,27 @@
-# CSPOV? huh?
+SIFT
+====
 
-CSPOV was the working title for SIFT.
+Satellite Information Familiarization Tool (SIFT) was designed by the SSEC to support scientists during forecaster training events. It provides a graphical interface for visualization and basic analysis of geostationary satellite data.
 
-# purpose
+Wiki Table of Contents
+----------------------
+
+TODO
+
+CSPOV? huh?
+-----------
+
+You may see the term CSPOV around this project. This is because CSPOV was the working title for SIFT.
+
+Purpose
+-------
 
 This is a moon-shot standalone rapid prototype for fluidly presenting meteorological imagery - specifically large-scale datasets like AHI/ABI/AMI - in combination with other sources. It should be immediately approachable to the novice, sufficient in accuracy for real analysis exercises, and free for use and modification by the community.
 
 Ultimately, this should make use of the capability of modern multiplatform OpenGL (including WebGL at some point) to provide full-resolution imagery manipulation, animation, as well as scientific combination and enhancement capability in a classroom setting.
 
-# what we hope to learn
+What we hope to learn
+---------------------
 
 A lot of capability of modern computers resides in the video subsystem. Efforts such as vispy show that a lot of heavy lifting for time-critical or data-intensive rendering can be done using well-standardized OpenGL capabilities across languages, operating systems, and even in the web browser using WebGL now. 
 
@@ -18,7 +31,8 @@ Later experiments will include using GLSL (shading language) to allow real-time 
 
 Once we have a stable and useful system of applications/scripts/plugins, we can consider porting or bridging the engine and tools to other target systems, e.g. Web/mobile/tablet.
 
-# methodology
+Methodology
+-----------
 
 The initial prototyping is done in Anaconda Python 3 using PyQt4 and PyOpenGL. This is a stable, science-oriented, modular and modern development environment available for Windows, Mac and Linux.
 
@@ -28,7 +42,8 @@ Establishing simple-to-approach extensibility and cooperation with other program
 
 In fact, multiple complementary or alternative applications in multiple languages may have to cooperate in one workspace to get the user what s/he wants. For instance, a probe process written in MATLAB should be able to take shape selection information from the map GUI, and provide an HTML control updated with a D3.js javascript visualization. 
 
-# Development Environment Setup
+Development Environment Setup
+-----------------------------
 
 Download Anaconda 3 v2.3 or newer for your platform. You don't need admin to install it. If you have not already, clone the CSPOV repository and checkout the develop branch. Then run the following:
 
@@ -45,7 +60,8 @@ Note that the version of vispy on larch is from commit `65edc3245aaf1e2e55d60d9c
 
 Developer info is [here](developer-info)
 
-# Viper01 Development Setup
+Windows Development Setup
+-------------------------
 
 1. Download and install Anaconda3 64-bit for Windows
 2. Download and install git 64-bit for Windows
@@ -57,7 +73,8 @@ Developer info is [here](developer-info)
 8. In the anaconda terminal change to the CSPOV git checkout, then to the "py" directory, and run "python setup.py develop".
 9. Run "python -m cspov -vvv --glob-pattern C:\Users\guamadmin\test_data\0??0\HS*B02*merc.tif".
 
-# Windows 7 64-bit Production Setup
+Windows 7 64-bit Production Setup
+---------------------------------
 
 1. Build a USB drive installer and run it by following the instructions in the repository `install_scripts/win-64/README`. (David Hoese has an already built drive)
 
@@ -88,7 +105,8 @@ or:
     activate sift
     conda update -c http://larch.ssec.wisc.edu/channels/cspov cspov
 
-# Mac Production Installation
+Mac Production Installation
+---------------------------
 
 1. Install Anaconda for 64-bit Mac with Python 3.4 (Google "Download Anaconda" to find download and installation instructions). Make sure that after installation you can do "which python" in the terminal and it returns the Anaconda path. This may require temporary or permanent PATH manipulation.
 
