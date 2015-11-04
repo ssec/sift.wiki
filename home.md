@@ -14,7 +14,7 @@ Table of Contents
 6. [Map Boundaries](map-boundaries)
 7. [Tile Management (design)](tile-management)
 8. [Functionality Requirements](requirements)
-9. [Testing (Outdated)](testing)
+9. [Testing](testing)
 10. [Vocabulary](architectural-vocabulary)
 
 CSPOV? huh?
