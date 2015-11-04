@@ -68,5 +68,5 @@ Dave Hoese: Programmer / Software Packaging / Data Wrangling
 
 Eva Schiffer: Programmer / UI Design
 
-Code Phillips: Data Wrangling
+Coda Phillips: Data Wrangling
 
