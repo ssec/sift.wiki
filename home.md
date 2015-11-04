@@ -50,3 +50,17 @@ We will lean on other high-quality open source systems in the geoscience and sat
 Establishing simple-to-approach extensibility and cooperation with other programs is a priority. Building a monolithic system incapable of shedding past missteps is a sure route to failure. A simple internal data representation ("workspace") should allow others to bring their data into the system in minutes, not days. Authoring plugins should not require deep knowledge of the internals of the visualization application. 
 
 In fact, multiple complementary or alternative applications in multiple languages may have to cooperate in one workspace to get the user what s/he wants. For instance, a probe process written in MATLAB should be able to take shape selection information from the map GUI, and provide an HTML control updated with a D3.js javascript visualization. 
+
+
+Personnel
+---------
+Jordan Gerth: Program Manager / Software Testing / Forecast Trainer
+Kathy Strabala, Scott Lindstrom, Tim Schmit: Forecast Trainers / Software Testing
+
+William Straka III, Jessica Braun, Graeme Martin: Software Testing
+
+Ray Garcia: Architect / Programmer
+Dave Hoese: Programmer / Software Packaging / Data Wrangling
+Eva Schiffer: Programmer / UI Design
+Code Phillips: Data Wrangling
+
