@@ -15,7 +15,7 @@ Download Anaconda 3 v2.3 or newer for your platform. You don't need admin to ins
     conda create -n sift python=3.4 anaconda
     source activate sift
     conda install netCDF4=1.1.9 h5py=2.5.0 pyopengl=3.1.1a1 gdal=1.11.2 pyproj=1.9.4 numpy=1.9.3 rasterio==0.24.0 pyqt==4.10.4
-    conda install -c http://larch.ssec.wisc.edu/channels/cspov pyshp vispy
+    conda install -c http://larch.ssec.wisc.edu/channels/cspov pyshp shapely vispy
     cd /path/to/CSPOV/py
     python setup.py develop
     cd ~
