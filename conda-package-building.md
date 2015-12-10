@@ -72,3 +72,18 @@ To update the package later:
     conda update -c http://larch.ssec.wisc.edu/channels/cspov cspov
 
 Other useful flags are `-y` to answer yes to all questions and `-f` to force the reinstall/update even if the package is already installed. The `-f` flag will not update/install dependencies.
+
+Creating a Windows Installer
+----------------------------
+
+Creating a Windows 7 installer for SIFT is a two step process. The first step uses PyInstaller to create a single executable directory and the second step uses Inno Setup Compiler to create a setup.exe for installing this directory on Windows machines. This is currently done on a Windows 7 Virtual Machine. The following steps were used to setup the machine for this process:
+
+1. Create a working Anaconda environment with the SIFT installed, preferably via the conda package. This will set up dependencies.
+2. Install Git for Windows and checkout a copy of the code. Alternatively, if using a Windows VM share your host machine's checkout of the code.
+3. Uninstall SIFT by running `conda uninstall cspov`. This is done as a precaution so that building the executable doesn't pull the wrong code or libraries.
+4. Install PyInstaller to the conda environment: `pip install pyinstaller`
+5. Install Inno Setup: http://www.jrsoftware.org/isdl.php
+6. From the `CSPOV/py` directory run `pyinstaller sift.spec`.
+7. Open the Inno Setup Compiler GUI and open the "sift.iss" script from the repository. Click the green compile button to create a setup.exe file in `CSPOV/py/sift_inno_setup_output`.
+
+Make sure that all versions are up to date in `setup.py`, `sift.iss`, the conda recipe's `meta.yaml` file, and the title bar of the GUI.
