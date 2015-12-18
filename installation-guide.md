@@ -7,6 +7,28 @@ Note that SIFT is currently dependent on a specific version of the `vispy` libra
 
 Developer information can be found [here](developer-info).
 
+System Requirements
+-------------------
+
+- Mac OS X >=10.10 / Windows >=7 / Linux >=CentOS6
+- 16GB RAM
+- 128GB SSD Free Space (SIFT caches data on-disk)
+- 2GB VRAM with OpenGL 3 support
+- Sample datasets (pre-projected mercator GeoTIFF files) require up to 1TB of storage.
+
+Test systems have included Lenovo (Windows), Retina MacBook Pro, and System76 Linux laptops. AMD, nVidia, and Intel GPUs tested. You may be able to get by with lower specs, at a performance penalty.
+
+
+Machine Utilization
+-------------------
+Here's what to expect from the 0.7 series SIFT:
+- 64MB of VRAM used per layer loaded
+- 500MB ~ 8.5GB of workspace needed per 2km ~ 0.5km resolution image
+- Initial loading of GeoTIFF data into workspace can be slow (we're working on this!)
+- More layers = slower re-tiles
+
+
+
 Development Environment Setup
 -----------------------------
 
