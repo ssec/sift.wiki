@@ -28,6 +28,12 @@ Here's what to expect from the 0.7 series SIFT:
 - More layers = slower re-tiles
 
 
+Windows Installer
+-----------------
+Starting with SIFT 0.7.2, a setup.exe installer package with all dependencies is available for Windows 7 and above. It will create a Start menu entry, and a workspace cache directory in your user folder. 
+
+The workspace can be deleted to recover disk space, though it is used by the File > Open from Cache... and File > Open Recent commands to speed up recently-used layer loading considerably. 
+
 
 Development Environment Setup
 -----------------------------
