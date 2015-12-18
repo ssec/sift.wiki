@@ -10,13 +10,13 @@ Developer information can be found [here](developer-info).
 System Requirements
 -------------------
 
-- Mac OS X >=10.10 / Windows >=7 / Linux >=CentOS6
+- Windows >=7 / Mac OS X >=10.10 / Linux >=CentOS6
 - 16GB RAM
 - 128GB SSD Free Space (SIFT caches data on-disk)
-- 2GB VRAM with OpenGL 3 support
+- GPU with 2GB VRAM & OpenGL 3 support (nVidia, Intel, AMD tested)
 - Sample datasets (pre-projected mercator GeoTIFF files) require up to 1TB of storage.
 
-Test systems have included Lenovo (Windows), Retina MacBook Pro, and System76 Linux laptops. AMD, nVidia, and Intel GPUs tested. You may be able to get by with lower specs, at a performance penalty.
+Test systems have included Lenovo W541 (Windows), Retina MacBook Pro, and System76 Linux laptops. You may be able to get by with lower specs, at a performance penalty.
 
 
 Machine Utilization
