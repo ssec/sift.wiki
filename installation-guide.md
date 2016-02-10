@@ -32,8 +32,9 @@ Windows Installer
 -----------------
 Starting with SIFT 0.7.2, a setup.exe installer package with all dependencies is available for Windows 7 and above. It will create a Start menu entry, and a workspace cache directory in your user folder. 
 
-The workspace can be deleted to recover disk space, though it is used by the File > Open from Cache... and File > Open Recent commands to speed up recently-used layer loading considerably. 
+The workspace can be deleted to recover disk space, though it is used by the File > Open from Cache... and File > Open Recent commands to speed up recently-used layer loading considerably.
 
+The setup.exe can be downloaded [here](http://www.ssec.wisc.edu/~davidh/sift/setup.exe).
 
 Development Environment Setup
 -----------------------------
