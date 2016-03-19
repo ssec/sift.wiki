@@ -41,10 +41,9 @@ Development Environment Setup
 
 Download Anaconda 3 v2.3 or newer for your platform. You don't need admin to install it. If you have not already, clone the CSPOV repository and checkout the develop branch. Then run the following:
 
-    conda create -n sift python=3.4 anaconda
-    source activate sift
     cd /path/to/CSPOV
     conda create -c http://larch.ssec.wisc.edu/channels/cspov -n sift --file conda-osx-jbraun-v070.txt 
+    source activate sift
     cd py
     python setup.py develop
     cd ~
