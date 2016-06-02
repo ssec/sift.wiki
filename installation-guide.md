@@ -123,7 +123,7 @@ Linux Production Installation
 2. Run the following commands once the `conda` command is properly in your PATH:
 
         conda create -n sift python=3.4 anaconda
-        activate sift
+        source activate sift
         conda install -c http://larch.ssec.wisc.edu/channels/cspov cspov
 
 3. Run SIFT by calling the following command (must have environment active):
