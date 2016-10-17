@@ -12,3 +12,10 @@ c.	Before this runs, you need to specify, in the bash file, the out directory.  
 (3)	Another script transforms the netCDF files created above (with hsd2nc2km_iris.bash) .  There’s an input directory – that should be the same as the output directory in the .bash file in (2).   An output file needs to be specified.   Another set of input required is the name of the files that are in that input directory, and that file can be generated this way:   ls -1 /odyssey/scratch/scottl/outdir/ > ~/sift_netcdfs_1.txt ;  /odyssey/scratch/scottl/outdir/ was the clean output directory into which the hsd2nc2km_iris file wrote.    You need to know how many files there are (piping the listing into the unix command wc can do that).
 
 (4)	sbatch --array=1-128 sift2_geotiff_creation.sbatch /home/scottl/sift_netcdfs_1.txt  .  There are 128 file names in the sift_netcdfs_1.txt file.
+
+You can control the domain that is output if you edit to the sift2_geotiff_creation.sbatch file.  The line you have to change is this one:
+
+# CHANGE EXTENTS:
+python -m sift.project.ahi2merc -vvv --tiled --compress DEFLATE --extent 120 -5 150 35 --predictor 1 --blockxsize 256 --blockysize 256 --input-pattern "${FILE}" "${IDIR}" ${ODIR} || oops "Python failed: $SLURM_ARRAY_TASK_ID : $FILE"
+
+As it's written above, the --extent keyword is limiting the region of output, in this case from 5 degrees south to 35 degrees north, and from 120 E to 150 E.  If you want a full disk image, just get rid of --extent and its 4 entries entirely
