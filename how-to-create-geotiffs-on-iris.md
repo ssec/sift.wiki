@@ -20,3 +20,7 @@ You can control the domain that is output if you edit to the sift2_geotiff_creat
 python -m sift.project.ahi2merc -vvv --tiled --compress DEFLATE **--extent 120 -5 150 35** --predictor 1 --blockxsize 256 --blockysize 256 --input-pattern "${FILE}" "${IDIR}" ${ODIR} || oops "Python failed: $SLURM_ARRAY_TASK_ID : $FILE"
 
 As it's written above, the --extent keyword is limiting the region of output, in this case from 5 degrees south to 35 degrees north, and from 120 E to 150 E.  If you want a full disk image, just get rid of --extent and its 4 entries entirely
+
+
+One more thing:  after a while, data are shifted off the archive on /fjord
+If you need old data, you can find it here:  /arcdata/nongoes/japan/himawari08/ -- within the subdirectories beneath
