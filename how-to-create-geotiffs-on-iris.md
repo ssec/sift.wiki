@@ -24,3 +24,5 @@ As it's written above, the --extent keyword is limiting the region of output, in
 
 One more thing:  after a while, data are shifted off the archive on /fjord
 If you need old data, you can find it here:  /arcdata/nongoes/japan/himawari08/ -- within the subdirectories beneath
+
+Oh, and one more more thing -- sometimes the creation of the .merc.tif files will not complete (this is the sift2_geotiff_creation.sbatch).  When that has happened, I rerun for the missing files and things generally work.   The iris cluster might be stepping on the job to let others run.
