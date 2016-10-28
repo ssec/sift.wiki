@@ -26,3 +26,6 @@ One more thing:  after a while, data are shifted off the archive on /fjord
 If you need old data, you can find it here:  /arcdata/nongoes/japan/himawari08/ -- within the subdirectories beneath
 
 Oh, and one more more thing -- sometimes the creation of the .merc.tif files will not complete (this is the sift2_geotiff_creation.sbatch).  When that has happened, I rerun for the missing files and things generally work.   The iris cluster might be stepping on the job to let others run.
+
+
+Coda:  I tried re-creating data with sift2_geotiff_creation.sbatch 1 week later, and problems ensued.  Investigation by Dave Hoese revealed that his conda environment (where python and all other third-party packages were installed, activated within the sbatch) was on /odyssey/scratch, where it has a 7-day lifespan/tmpwatch.  Libraries and executables were deleted and problems ensued.  It's now installed it in Dave's home directory so it shouldn't get deleted.
