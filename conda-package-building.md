@@ -3,10 +3,10 @@ Installation Overview
 
 The recommended installation method is using Anaconda for Python 3.4. CSPOV can then be installed and updated like other Anaconda packages. However, there is a little extra work to get conda to recognize the project compared to the usual `setup.py` method. We need to:
 
-    1. Create a [custom conda channel](http://conda.pydata.org/docs/custom-channels.html)
-    2. Create a [Conda Package](http://conda.pydata.org/docs/building/recipe.html)
-    3. Upload our package to the channel
-    4. Install the package by pointing conda to the custom channel
+1. Create a [custom conda channel](http://conda.pydata.org/docs/custom-channels.html)
+2. Create a [Conda Package](http://conda.pydata.org/docs/building/recipe.html)
+3. Upload our package to the channel
+4. Install the package by pointing conda to the custom channel
 
 Create a Custom Channel
 -----------------------
