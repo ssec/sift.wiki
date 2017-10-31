@@ -39,17 +39,28 @@ The setup.exe can be downloaded [here](http://www.ssec.wisc.edu/~davidh/sift/set
 Development Environment Setup
 -----------------------------
 
-Download Anaconda 3 v2.3 or newer for your platform. You don't need admin to install it. If you have not already, clone the CSPOV repository and checkout the develop branch. Then run the following:
+Download Anaconda 3 v2.3 or newer for your platform. You don't need admin to install it. If you have not already, clone the SIFT repository and checkout the develop branch:
 
-    cd /path/to/CSPOV
-    conda create -c http://larch.ssec.wisc.edu/channels/cspov -n sift --file conda-osx-jbraun-v070.txt 
+    git clone git@gitlab.ssec.wisc.edu:SIFT/sift.git
+    git checkout -t origin/develop
+
+Additionally you will want to add the `conda-forge` channel to your conda config to download more recent versions of conda packages:
+
+    conda config --add channels conda-forge
+
+Then run the following:
+
+    cd /path/to/sift
+    # create a environment named 'sift' and install the 'sift' package from larch
+    conda create -c conda-forge http://larch.ssec.wisc.edu/channels/cspov -n sift -c http://larch.ssec.wisc.edu/channels/sift sift 
     source activate sift
-    cd py
+    # uninstall the conda version of sift
+    conda uninstall sift
+    # install sift from the repository
     python setup.py develop
-    cd ~
-    python -m cspov -vvv -w /path/to/workspace
+    python -m sift -vvv -w /path/to/workspace
 
-Note that the version of vispy on larch is from commit `65edc3245aaf1e2e55d60d9c3c4abb68564b5972`.
+Note: If you are making changes to Ray Garcia's `goesr` package you will want to also remove `goesr` from the conda environment and install it in development mode similar to sift above.
 
 Windows Development Setup
 -------------------------
