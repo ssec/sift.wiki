@@ -42,6 +42,7 @@ Development Environment Setup
 Download Anaconda 3 v2.3 or newer for your platform. You don't need admin to install it. If you have not already, clone the SIFT repository and checkout the develop branch:
 
     git clone git@gitlab.ssec.wisc.edu:SIFT/sift.git
+    cd sift
     git checkout -t origin/develop
 
 Additionally you will want to add the `conda-forge` channel to your conda config to download more recent versions of conda packages:
