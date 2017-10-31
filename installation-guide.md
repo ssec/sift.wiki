@@ -53,7 +53,7 @@ Then run the following:
 
     cd /path/to/sift
     # create a environment named 'sift' and install the 'sift' package from larch
-    conda create -c conda-forge http://larch.ssec.wisc.edu/channels/cspov -n sift -c http://larch.ssec.wisc.edu/channels/sift sift 
+    conda create -c conda-forge http://larch.ssec.wisc.edu/channels/cspov -n sift sift 
     source activate sift
     # uninstall the conda version of sift
     conda uninstall sift
