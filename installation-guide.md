@@ -58,8 +58,12 @@ Then run the following:
     # uninstall the conda version of sift
     conda uninstall sift
     # install sift from the repository
-    python setup.py develop
-    python -m sift -vvv -w /path/to/workspace
+    pip install -e .
+    python -m sift -vvv
+
+Additionally for testing the development version of SIFT 1.0, the following should be installed before running `pip install -e .` above:
+
+    conda install -c http://larch.ssec.wisc.edu/channels/sift quamash pyqtgraph colormap pyresample pyspectral trollimage imageio trollsift pyorbital
 
 Note: If you are making changes to Ray Garcia's `goesr` package you will want to also remove `goesr` from the conda environment and install it in development mode similar to sift above.
 
