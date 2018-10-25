@@ -17,8 +17,8 @@ Developer Info
 Windows Virtual Machine
 -----------------------
 
-If you do not develop on a Windows machine there is a VMWare Virtual Machine available by connecting to `cifs://beans/Users$/davidh/Data/Machines/` via Finder's Connect to Server or other CIFS supported mounting solution. Once you open the virtual machine in VMWare you should be able to activate and update the cspov package with the following commands:
+If you do not develop on a Windows machine there is a VMWare Virtual Machine available by connecting to `cifs://beans/Users$/davidh/Data/Machines/` via Finder's Connect to Server or other CIFS supported mounting solution. Once you open the virtual machine in VMWare you should be able to activate and update the sift package with the following commands:
 
     activate sift
-    conda update -c http://larch.ssec.wisc.edu/channels/cspov cspov
+    conda update -c http://larch.ssec.wisc.edu/channels/sift sift
 
