@@ -1,6 +1,9 @@
 Reproject AHI Recipe
 ====================
 
+DEPRECATED: This processing is no longer needed or supported in current versions of SIFT.
+
+
 Currently CSPOV requires data files to be preprocessed in to mercator projected geotiff files. This processing has two main steps, but both can be easily called with the following command:
 
     py/cspov/project/project_time_step.sh in_dir out_dir
