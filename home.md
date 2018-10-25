@@ -10,12 +10,11 @@ Table of Contents
 2. [Conda Package Building](conda-package-building)
 3. [Developer Information](developer-info)
 4. [Document Model](document-model)
-5. [File Reprojection](gdal-reprojection)
-6. [Map Boundaries](map-boundaries)
-7. [Tile Management (design)](tile-management)
-8. [Functionality Requirements](requirements)
-9. [Testing](testing)
-10. [Vocabulary](architectural-vocabulary)
+5. [Map Boundaries](map-boundaries)
+6. [Tile Management (design)](tile-management)
+7. [Functionality Requirements](requirements)
+8. [Testing](testing)
+9. [Vocabulary](architectural-vocabulary)
 
 CSPOV? huh?
 -----------
