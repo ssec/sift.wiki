@@ -1,3 +1,6 @@
+
+Deprecated.   It doesn't work anymore this way because axi-tools allows you to create netcdf files with AHI data that SIFT recognizes.  The extra step to make geotiffs is not necessary.
+
 How to create datasets for SIFT.
 
 I do this on iris with scripts that Dave Hoese put together, and it worked nicely in September/October 2016
