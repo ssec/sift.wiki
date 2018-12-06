@@ -7,3 +7,5 @@ SIFT will directly read in GOES-16 (and GOES-17) data that has been requested an
 Once the data are in place, start up SIFT. How this is done varies by operating system. In RedHat linux, for example, it's done by executing a script. On Windows 10, you might click on an Icon.   The SIFT Window should appear, as shown below.(Version 1.0.3 is being used).
 
  ![](file://beans/users$/scottl/Data/Desktop/SIFT%20Users%20Guide%20Figures/SIFT_On_Opening.gif)
+
+The image above shows SIFT.
