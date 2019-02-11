@@ -14,6 +14,14 @@ When you have data, under the 'File' Tab in the SIFT window, click on File-Open 
 
 When data have been loaded, the ‘Layers’ and ‘Layer Details’ windows within the SIFT display will contain information.  In the example below, all 16 ABI channels from 15:07:19 on November 2017 have been loaded.  Note that Band 1 is highlighted – in blue – in the ‘Layers’ list – this means it’s being displayed.  The check marks in the other bands means they are ready to be displayed if you animate this field (in which case you’ll see all 16 bands sequentially) or if you hit the ‘Pg Up’ key (Up Arrow) or ‘Pg Dn’ key (Down Arrow) on the keyboard to cycle through the bands.  (If you load multiple times, the Right/Left arrows change view of the scene to the next/previous time, respectively).  If the Check Box is checked, then the top-most check-box will be what you see on the screen.  When SIFT animates, you’ll note that check boxes are turned off.  You can also turn them off manually by clicking on them, toggling them off.
 
+![](https://www.ssec.wisc.edu/~scottl/GIFT/imagesUsersGuide/SIFTWithData.gif)
 
+In this example above, all 16 ABI Bands for one time, for the CONUS scan sector, have been loaded.  The projection used to display is LCC CONUS -- that can be changed by clicking on the drop-down menu and choosing a different pre-loaded projection (For example, GOES-East, a full-disk representation centered at 75.2 degrees W Longitude).  Loading the data forces changes in the SIFT display window also, as you can see above. The 'Layers' window has information in it, and the 'Layer Details' window is also filled.   If you right-click on the SIFT display, you will activate the 'probe' feature as shown below.  That Red Dot shows where the Probe is, and values for all loaded bands are displayed.
+
+![](https://www.ssec.wisc.edu/~scottl/GIFT/imagesUsersGuide/SIFTWithDataProbe.gif)
+
+If you want to expand the Layer Probe window, that is doable:  double click on the top of the window and drag it out, and reposition is as shown below.
+
+![](https://www.ssec.wisc.edu/~scottl/GIFT/imagesUsersGuide/SIFTWithLayerPoppedOut.gif)
 
 There are a couple of YouTube tutorials available.  A shorter video describes how to use SIFT to create the Split Window Difference that can be used to detect dust (or moisture differences) in the atmosphere.  ([Link](https://www.youtube.com/watch?v=vHE4eQHmpL4)).  A second video describes how to create an Air Mass RGB. ([Link](https://www.youtube.com/watch?v=bn12KwnpFto)).
