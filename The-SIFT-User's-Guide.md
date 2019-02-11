@@ -9,3 +9,5 @@ Once the data are in place, start up SIFT. How this is done varies by operating 
 ![SIFT Display on opening](https://www.ssec.wisc.edu/~scottl/GIFT/imagesUsersGuide/SIFT_On_Opening.gif)
 
 The image above shows SIFT.   In addition to the main SIFT display, note other windows that -- upon opening -- are not populated with information (Yet): The 'Layers' window (upper right); the 'Area Probe Graphs' (upper right, underneath the 'Layers' window; you can bring it forward by clicking the tab); the 'Layer Details' window (center right); and 'Composite Details' that are in the lower right: 'Layer Details' ; 'RGB Bounds'; 'Timeline')
+
+There are a couple of YouTube tutorials available.  A shorter video describes how to use SIFT to create the Split Window Difference that can be used to detect dust (or moisture differences) in the atmosphere.  ([Link](https://www.youtube.com/watch?v=vHE4eQHmpL4)).  A second video describes how to create an Air Mass RGB. ([Link](https://www.youtube.com/watch?v=bn12KwnpFto)).
