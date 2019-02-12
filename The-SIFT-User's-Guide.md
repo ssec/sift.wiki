@@ -26,4 +26,14 @@ If you want to expand the Layer Probe window, that is doable:  double click on t
 
 The animation at this link ([Link](https://www.ssec.wisc.edu/~scottl/GIFT/imagesUsersGuide/SIFTBand01-16StepThrough.gif)) steps through all 16 bands.  The probe has been moved to a different location than shown above.
 
+
+
+In the image above, the Layer List has been popped back into (reattached to) the SIFT window -- this is done by double-clicking on the title bar.  Note that the cursor is clicking on the 'Region' tab.  Do this to create a sub-region for which you want to investigate satellite band properties.  After clicking, define a polygon by right-clicking on locations.  Close the polygon by right-clicking on the initial point.  This sequence of events is shown in this animation ([Link](https://www.ssec.wisc.edu/~scottl/GIFT/imagesUsersGuide/RegionStepThrough.gif)).
+
+![](https://www.ssec.wisc.edu/~scottl/GIFT/imagesUsersGuide/SIFTRegion.gif)
+
+When you have defined a region, the 'Area Probe Graphs' window on the right-hand side of the main SIFT display becomes active (this window shares space with the 'Layers' window;  if you click on 'Area Probe Graphs' the window will be brought to the forefront).
+
+
+
 There are a couple of YouTube tutorials available.  A shorter video describes how to use SIFT to create the Split Window Difference that can be used to detect dust (or moisture differences) in the atmosphere.  ([Link](https://www.youtube.com/watch?v=vHE4eQHmpL4)).  A second video describes how to create an Air Mass RGB. ([Link](https://www.youtube.com/watch?v=bn12KwnpFto)).
