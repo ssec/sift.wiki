@@ -20,7 +20,7 @@ In this example above, all 16 ABI Bands for one time, for the CONUS scan sector,
 
 ![](https://www.ssec.wisc.edu/~scottl/GIFT/imagesUsersGuide/SIFTWithDataProbe.gif)
 
-If you want to expand the Layer Probe window, that is doable:  double click on the top of the window and drag it out, and reposition is as shown below.
+If you want to expand the Layer Probe window, that is doable:  double click on the top of the window and drag it out, and reposition is as shown below.  A good lab exercise for students is to have them view the probe values in isolation and intuit the scene that must be being sensed.
 
 ![](https://www.ssec.wisc.edu/~scottl/GIFT/imagesUsersGuide/SIFTWithLayerPoppedOut.gif)
 
