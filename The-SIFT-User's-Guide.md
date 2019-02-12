@@ -32,7 +32,7 @@ In the image above, the Layer List has been popped back into (reattached to) the
 
 
 
-When you have defined a region, the 'Area Probe Graphs' window on the right-hand side of the main SIFT display becomes active (this window shares space with the 'Layers' window;  if you click on 'Area Probe Graphs' the window will be brought to the forefront).
+When you have defined a region, the 'Area Probe Graphs' window on the right-hand side of the main SIFT display becomes active (this window shares space with the 'Layers' window;  if you click on 'Area Probe Graphs' the window will be brought to the forefront, as shown below).
 
 ![](https://www.ssec.wisc.edu/~scottl/GIFT/imagesUsersGuide/AreaProbeGraph1.gif)
 
