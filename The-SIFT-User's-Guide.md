@@ -36,4 +36,8 @@ When you have defined a region, the 'Area Probe Graphs' window on the right-hand
 
 ![](https://www.ssec.wisc.edu/~scottl/GIFT/imagesUsersGuide/AreaProbeGraph1.gif)
 
+You can also Double Click on the title bar of the Area Probe Graphs window and separate it from the SIFT Display, and enlarge it, as shown below.  Note the choices available at the bottom -- the bar graph shows Band 1 -- but any band that is displayed can also be shown in bar graph form for the region selected.  And you can compare bands as well by clicking on the 'VS' box, and choosing the second band.
+
+![](https://www.ssec.wisc.edu/~scottl/GIFT/imagesUsersGuide/BarGraph.png)
+
 There are a couple of YouTube tutorials available.  A shorter video describes how to use SIFT to create the Split Window Difference that can be used to detect dust (or moisture differences) in the atmosphere.  ([Link](https://www.youtube.com/watch?v=vHE4eQHmpL4)).  A second video describes how to create an Air Mass RGB. ([Link](https://www.youtube.com/watch?v=bn12KwnpFto)).
