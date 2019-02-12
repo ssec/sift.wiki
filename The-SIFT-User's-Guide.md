@@ -40,4 +40,8 @@ You can also Double Click on the title bar of the Area Probe Graphs window and s
 
 ![](https://www.ssec.wisc.edu/~scottl/GIFT/imagesUsersGuide/BarGraph.png)
 
+The image below shows Band 2 vs. Band 5 (that is, visible vs. snow-ice band).  The labels have been modified from their default values, shown in the bar graph above, and the axes have been defined.  The dashed line shows x = y.  In this case, Band 2 reflectances are much greater than Band 5 reflectances, a characteristic feature of ice clouds.
+
+![](https://www.ssec.wisc.edu/~scottl/GIFT/imagesUsersGuide/B02vB05Labels.png)
+
 There are a couple of YouTube tutorials available.  A shorter video describes how to use SIFT to create the Split Window Difference that can be used to detect dust (or moisture differences) in the atmosphere.  ([Link](https://www.youtube.com/watch?v=vHE4eQHmpL4)).  A second video describes how to create an Air Mass RGB. ([Link](https://www.youtube.com/watch?v=bn12KwnpFto)).
