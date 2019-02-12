@@ -20,8 +20,12 @@ In this example above, all 16 ABI Bands for one time, for the CONUS scan sector,
 
 ![](https://www.ssec.wisc.edu/~scottl/GIFT/imagesUsersGuide/SIFTWithDataProbe.gif)
 
-If you want to expand the Layer Probe window, that is doable:  double click on the top of the window and drag it out, and reposition is as shown below.  A good lab exercise for students is to have them view the probe values in isolation and intuit the scene that must be being sensed.
+If you want to expand the Layer Probe window, that is doable:  double click on the top of the window and drag it out, and reposition is as shown below.  A good lab exercise for students is to have them view the probe values in isolation and intuit the scene that must be being sensed.  For the example below, obvious questions might be (1) Why does Band 4 have such low reflectance values?  (2) Why are Band 7 brightness temperatures so warm?
 
 ![](https://www.ssec.wisc.edu/~scottl/GIFT/imagesUsersGuide/SIFTWithLayerPoppedOut.gif)
+
+The animation below steps through all 16 bands.  The probe has been moved to a different location than shown above.
+
+![](https://www.ssec.wisc.edu/~scottl/GIFT/imagesUsersGuide/SIFTBand01-16StepThrough.gif)
 
 There are a couple of YouTube tutorials available.  A shorter video describes how to use SIFT to create the Split Window Difference that can be used to detect dust (or moisture differences) in the atmosphere.  ([Link](https://www.youtube.com/watch?v=vHE4eQHmpL4)).  A second video describes how to create an Air Mass RGB. ([Link](https://www.youtube.com/watch?v=bn12KwnpFto)).
