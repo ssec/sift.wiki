@@ -24,8 +24,6 @@ If you want to expand the Layer Probe window, that is doable:  double click on t
 
 ![](https://www.ssec.wisc.edu/~scottl/GIFT/imagesUsersGuide/SIFTWithLayerPoppedOut.gif)
 
-The animation below steps through all 16 bands.  The probe has been moved to a different location than shown above.
-
-![](https://www.ssec.wisc.edu/~scottl/GIFT/imagesUsersGuide/SIFTBand01-16StepThrough.gif)
+The animation at this link ([Link](https://www.ssec.wisc.edu/~scottl/GIFT/imagesUsersGuide/SIFTBand01-16StepThrough.gif)) steps through all 16 bands.  The probe has been moved to a different location than shown above.
 
 There are a couple of YouTube tutorials available.  A shorter video describes how to use SIFT to create the Split Window Difference that can be used to detect dust (or moisture differences) in the atmosphere.  ([Link](https://www.youtube.com/watch?v=vHE4eQHmpL4)).  A second video describes how to create an Air Mass RGB. ([Link](https://www.youtube.com/watch?v=bn12KwnpFto)).
