@@ -106,6 +106,17 @@ If you would like to stop using the "sift" conda environment you can run the com
 
 Note: If you are making changes to Ray Garcia's `goesr` package you will want to also remove `goesr` from the conda environment and install it in development mode similar to sift above.
 
+Development Environment from Scratch [2019-03-12]
+-------------------------------------------------
+
+The preferred way to establish a development environment under conda is to install sift itself, which will bring in its dependencies automatically. During some phases of development a conda image may not be available that accurately represents the dependencies, e.g. during the shift from PyQt4+Python3.5 to PyQt5+Python3.7. A recipe for creating an environment from scratch, prior to adding development-mode sift source:
+
+    conda create -n sift37 python=3.7 anaconda
+    conda activate sift37
+    conda install -c conda-forge PyOpenGL shapely sqlalchemy pyqtgraph pygrib imageio numba pyshp matplotlib pyqt satpy
+    conda install -c http://larch.ssec.wisc.edu/channels/sift vispy goesr quamash
+
+
 Windows 64-bit Training Laptop Setup
 ------------------------------------
 
