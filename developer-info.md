@@ -1,17 +1,19 @@
-Developer Info
-==============
+Developer Process
+=================
 
-- Make yourself a feature branch, or a developer branch to work on. Push to gitlab. 
-- Branch naming convention is:
-  + develop : integration point (DaveH, RayG) for alpha testing
-  + master : merge point for shipping versions 
-  + feature-_description-of-feature_ : feature implementation
-  + bugfix-_description_of_bug_ : bugfixes for specific problems
-  + refactor-_description_of_refactoring_ : refactor branch, no function change
-- Use "#__" syntax in commit statements to reference tickets. 
-- Ray will do merges to develop / master several times a week. Merge requests could be fun.
-- Slack channel is https://ssec-dev.slack.com #vertex until we really need a private channel.
-- Don't make architectural changes without at least giving Ray the opportunity to stub it out.
+- Fork ssec/sift project on github. Point your working copy at that clone.
+  + Suggest using 'upstream' remote to ssec/sift, 'origin' to yourgithubuser/sift. 
+- Identify or create an issue describing the work to be done.
+- Create a feature-_____, bugfix-_____, refactor-_____, or experiment-______ branch you'll work on
+- Code! Hopefully the fun part.
+- Don't make architectural changes without at least giving djhoese and rayg-ssec the opportunity to stub it out or otherwise provide preliminary review.
+- Test your changes locally.
+- Check in your changes and push them to your fork.
+  + Preferably using "#__" syntax in your commit messages.
+  + Observe OSS best-practices in your git commit messages, with an active summary line followed by details.
+- Submit a pull request (PR), identifying djhoese and/or rayg-ssec as reviewers.
+- Update your changes in response to feedback, including any PEP8 recommendations from stickler CI.
+- Communicate with other devs through Github PR interface, and Gitter.im as needed.
 - See the [Testing](testing) page for information on sample data and common test cases.
 
 Windows Virtual Machine
@@ -21,4 +23,3 @@ If you do not develop on a Windows machine there is a VMWare Virtual Machine ava
 
     activate sift
     conda update -c http://larch.ssec.wisc.edu/channels/sift sift
-
