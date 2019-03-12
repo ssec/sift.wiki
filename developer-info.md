@@ -4,8 +4,8 @@ Developer Process
 - Fork ssec/sift project on github. Point your working copy at that clone.
   + Suggest using 'upstream' remote to ssec/sift, 'origin' to yourgithubuser/sift. 
 - Identify or create an issue describing the work to be done.
-- Create a feature-_____, bugfix-_____, refactor-_____, or experiment-______ branch you'll work on
-- Code! Hopefully the fun part.
+- Create a "feature-XXXXXXXX", "bugfix-XXXXXXXX", "refactor-XXXXXXXX", or "experiment-XXXXXXXX" branch you'll work on. Branch names should indicate in two to four words the nature of the changes in the branch.
+- Write/amend/remove code!
 - Don't make architectural changes without at least giving djhoese and rayg-ssec the opportunity to stub it out or otherwise provide preliminary review.
 - Test your changes locally.
 - Check in your changes and push them to your fork.
