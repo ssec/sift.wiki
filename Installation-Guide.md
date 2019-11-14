@@ -1,0 +1,128 @@
+# Installation Guide
+
+The following sections describe how to install SIFT and its dependencies using the Anaconda Python Environment. SIFT  works on Windows, Mac, and Linux, but depends on many complex libraries and relies heavily on GPU (video card) processing via PyOpenGL and vispy which may make installation difficult on some platforms and systems.
+
+SIFT is distributed as an all-in-one application or bundle installation. It can also be installed as a python library called "uwsift". See the below sections for instructions on how to install SIFT.
+
+## System Requirements
+
+- Windows >=7 / Mac OS X >=10.10 / Linux >=CentOS7
+- 16GB RAM
+- 128GB SSD Free Space (SIFT caches data on-disk)
+- GPU with 2GB VRAM & OpenGL 3 support (nVidia, Intel, AMD tested)
+- Sample datasets may require up to 1TB of storage.
+
+Test systems have included Lenovo W541 (Windows), Retina MacBook Pro, and System76 Linux laptops. You may be able to get by with lower specs, at a performance penalty.
+
+
+## Machine Utilization
+
+Here's what to expect from the 1.0 series SIFT:
+
+- 64MB of VRAM used per layer loaded
+- 128MB ~ 2GB of workspace needed per 2km ~ 0.5km resolution image
+- Initial loading of data will be slower than future loads
+- More layers = slower performance
+
+## Application and Bundle Installation
+
+### Windows Installer
+
+SIFT is available as an executable installer for Windows 7 and above with all dependencies provided. It will create a Start menu entry, and a workspace cache directory in your user folder. 
+
+The workspace can be deleted to recover disk space, though it is used by the File > Open from Cache... and File > Open Recent commands to speed up recently-used layer loading considerably.
+
+The installer (.exe) can be downloaded from our FTP server [here](ftp.ssec.wisc.edu/pub/sift/dist).
+
+Note that by default SIFT caches files in a "workspace" located
+at the user's
+`/Users/<User>/AppData/Local/CIMSS-SSEC/SIFT/Cache/workspace` directory.
+Configuration files for the application are stored in the user's
+`/Users/<User>/AppData/Roaming/CIMSS-SSEC/SIFT/settings` directory.
+
+### Linux Installer
+
+SIFT is available as an all-in-one tarball (.tar.gz) for CentOS 7+ systems. It can be downloaded from our FTP server [here](ftp.ssec.wisc.edu/pub/sift/dist). Once downloaded the files must be extracted:
+
+    tar -xzf SIFT_1.0.0.tar.gz
+
+This will create a `SIFT` directory. SIFT can then be run by doing:
+
+    SIFT/SIFT
+
+Adding a `-h` will show the available command line options, but the defaults should work in most cases.
+
+If SIFT will not start please ensure that the `LD_LIBRARY_PATH` environment variable is not set.
+
+SIFT will cache files in a `~/.cache/SIFT` directory and configuration
+files in a `~/.config/SIFT` directory.
+
+### Mac/OSX Installer
+
+SIFT is available as an all-in-one `.dmg` application. It can be downloaded from out FTP server [here](ftp.ssec.wisc.edu/pub/sift/dist). Once downloaded, double clicking on the `.dmg` file should extract the files and present a window with the `.app` application. Drag this your `Applications` folder. Due to Apple application signing restrictions, SIFT must first be run by right clicking on the application icon and choose "Open". After the first time, SIFT can be double clicked like any normal application or added to your Dock.
+
+SIFT will cache files in a `~/Library/Caches/SIFT` directory and configuration
+files in a `~/Library/Application Support/SIFT` directory.
+
+## Python Package Installation
+
+SIFT can be installed and run in a python environment with the same
+functionality as the application and bundle installations. SIFT can be installed
+with pip (PyPI) and with conda via the conda-forge channel. The SIFT team
+recommends using the conda installation method due to some of the more
+complex dependencies that SIFT has.
+
+### Installing with Conda
+
+SIFT is also made available as a conda package. This first requires installing a conda distribution (Anaconda or miniconda). To do this, first download Anaconda for Python 3 for your platform from [Anaconda's website](https://www.anaconda.com/download/). You don't need admin privileges to install it. After installing Anaconda, create a conda environment specifically for SIFT:
+
+Starting with version 1.1, SIFT can be installed from the conda-forge conda
+channel. It is recommended that a separate conda environment be made
+specifically for working with SIFT. SIFT can be installed during environment
+creation by doing:
+
+```bash
+conda create -n sift_env -c conda-forge --strict-channel-priority python=3.7 uwsift
+```
+    
+Where `sift_env` is whatever you want to name your environment. You can then
+activate your environment by running:
+
+```bash
+conda activate sift_env
+```
+
+See the "Running from the python package" section below to learn how to run
+SIFT.
+
+Alternatively, if you'd like to install SIFT in an existing conda environment, first activate
+your conda environment and then run:
+
+```bash
+conda install -c conda-forge uwsift
+```
+
+### Installing with pip
+
+Starting with version 1.1, SIFT can be installed with `pip` in a normal python
+environment. To install it run:
+
+```bash
+pip install uwsift
+```
+
+### Running from the python package
+
+To run the normal SIFT GUI run the following from the command line:
+
+```bash
+python -m uwsift
+```
+
+Append the `-h` flag to the above call to see the available command line
+options. The python library will cache data and store application settings
+in the same locations that the application installations do (see above).
+
+## Windows 64-bit Training Laptop Setup
+
+See `install_scripts/win-64/README` in the main repository for building and running a USB drive-based installer for SIFT. These instructions will install the necessary applications to install SIFT and download sample data.
