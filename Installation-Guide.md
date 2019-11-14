@@ -123,6 +123,12 @@ Append the `-h` flag to the above call to see the available command line
 options. The python library will cache data and store application settings
 in the same locations that the application installations do (see above).
 
+## Developer Installation
+
+If you'd like to contribute to SIFT or work with the current in-development version
+you can install SIFT from its source code. See the [Developer page](https://github.com/ssec/sift/wiki/developer-info)
+for more information.
+
 ## Windows 64-bit Training Laptop Setup
 
 See `install_scripts/win-64/README` in the main repository for building and running a USB drive-based installer for SIFT. These instructions will install the necessary applications to install SIFT and download sample data.
