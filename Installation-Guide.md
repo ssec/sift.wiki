@@ -126,7 +126,7 @@ in the same locations that the application installations do (see above).
 ## Developer Installation
 
 If you'd like to contribute to SIFT or work with the current in-development version
-you can install SIFT from its source code. See the [Developer page](https://github.com/ssec/sift/wiki/developer-info)
+you can install SIFT from its source code. See the [Contributing page](https://github.com/ssec/sift/wiki/Contributing)
 for more information.
 
 ## Windows 64-bit Training Laptop Setup
