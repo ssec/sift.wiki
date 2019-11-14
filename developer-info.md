@@ -1,5 +1,52 @@
-Developer Process
-=================
+# Contributing
+
+## Developer Installation
+
+The following instructions are for software developers or users who want to
+install the **unstable** version of SIFT directly from GitHub. The easiest way
+to do this is to first follow the
+[conda installation instructions](https://github.com/ssec/sift/wiki/Installation-Guide)
+by creating a new environment with the stable version of SIFT installed.
+
+Next we will need to uninstall the conda package of SIFT:
+
+```bash
+conda uninstall -f uwsift
+```
+
+This will force `uwsift` to be uninstalled without uninstalling its
+dependencies. We can then install the unstable version of SIFT from its source
+code. If you don't plan on making modifications to the SIFT source code then
+we can run the following command and run the `uwsift` package as usual (see
+above):
+
+```bash
+pip install git+https://github.com/ssec/sift.git
+```
+
+If you do plan on making changes to the source code and running SIFT to see
+the changes, you first need to clone the git repository:
+
+```bash
+git clone git@github.com:ssec/sift.git
+```
+
+Note the above command uses "SSH" access to GitHub which requires
+[setting up SSH keys](https://help.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh)
+on your GitHub account. You can alternatively use the
+`https://github.com/ssec/sift.git` URL.
+
+Now we can install SIFT from the source code:
+
+```bash
+cd sift
+pip install -e .
+```
+
+Any changes made to the source code from here on out will take effect
+immediately.
+
+## Developer Workflow
 
 - Fork ssec/sift project on github. Point your working copy at that clone.
   + Suggest using 'upstream' remote to ssec/sift, 'origin' to yourgithubuser/sift. 
