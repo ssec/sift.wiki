@@ -1,5 +1,19 @@
 # Contributing
 
+SIFT is an open source project with its core development happening at the Space Science and Engineering Center at the University of Wisconsin - Madison. We welcome all contributions whether they be bug reports, feature requests, bug fixes, new features, or documentation updates.
+
+The sections below will attempt to provide the necessary information for contribution changes to the GitHub repository.
+
+## Bug Reporting
+
+If you'd like to file a bug report please click the "Issues" button at the top of the GitHub page and then click the button "New issue" button. It is a good idea to search through the existing issues to make sure the bug you've found or the feature you are requesting hasn't already been filed.
+
+## Adding new features
+
+If you have an idea for a feature you'd like to implement in SIFT please create an issue on GitHub to discuss the feature with the core developers. They may be able to help guide you on how to add the feature.
+
+You can also chat with SIFT developers on the [Gitter chat](https://gitter.im/ssec/sift).
+
 ## Developer Installation
 
 The following instructions are for software developers or users who want to
