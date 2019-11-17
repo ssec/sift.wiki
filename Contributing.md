@@ -64,6 +64,27 @@ pip install -e .
 Any changes made to the source code from here on out will take effect
 immediately.
 
+## Building the Developer Documentation
+
+SIFT uses the sphinx documentation tool to generate its
+[developer documentation website](https://sift.readthedocs.io/en/latest/).
+The website is automatically generated from the contents of the `master` branch on GitHub. If you'd like to make changes to the documentation you can build the website locally to test things.
+In addition to the above Developer Installation process, you'll need to run the following commands to install sphinx-specific dependencies:
+
+```bash
+conda install -c conda-forge sphinx sphinx_rtd_theme
+pip install blockdiag sphinxcontrib-seqdiag sphinxcontrib-blockdiag
+```
+
+You can then generate the documentation by running:
+
+```bash
+cd doc
+make html
+```
+
+You can then open the `build/html/index.html` file in your preferred browser to preview the website.
+
 ## Developer Workflow
 
 - Fork ssec/sift project on github. Point your working copy at that clone.
