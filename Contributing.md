@@ -1,8 +1,14 @@
 # Contributing
 
-SIFT is an open source project with its core development happening at the Space Science and Engineering Center at the University of Wisconsin - Madison. We welcome all contributions whether they be bug reports, feature requests, bug fixes, new features, or documentation updates.
+SIFT is an open source project with its core development happening at the Space Science and Engineering Center (SSEC) at the University of Wisconsin - Madison. We welcome all contributions whether they are bug reports, feature requests, bug fixes, new features, or documentation updates.
 
-The sections below will attempt to provide the necessary information for contribution changes to the GitHub repository.
+The sections below will attempt to provide the necessary information for contribution changes to the GitHub repository. Note that some sections below may refer to SSEC-specific resources or may only apply to older versions of SIFT. Please contact the development team if you have any questions.
+
+## Development Team
+
+The majority of the SIFT team works at the Space Science and Engineering Center at the University of Wisconsin - Madison. Ray Garcia (@rayg-ssec) and David Hoese (@djhoese) are the core developers on the project and will help with any questions you have as best they can. Other SSEC developers like Eva Schiffer (@evas-ssec) or various undergraduate programming students can also be seen making contributions from time to time. If you'd like to chat with the developers about SIFT programming and design questions you can do so on our [Gitter Chat](https://gitter.im/ssec/sift).
+
+SIFT is managed and used in training by Scott Lindstrom (@ScottLindstrom) and Jordan Gerth (@jgerth).
 
 ## Bug Reporting
 
@@ -10,9 +16,7 @@ If you'd like to file a bug report please click the "Issues" button at the top o
 
 ## Adding new features
 
-If you have an idea for a feature you'd like to implement in SIFT please create an issue on GitHub to discuss the feature with the core developers. They may be able to help guide you on how to add the feature.
-
-You can also chat with SIFT developers on the [Gitter chat](https://gitter.im/ssec/sift).
+If you have an idea for a feature you'd like to implement in SIFT please create an issue on GitHub to discuss the feature with the core developers. You can also chat with SIFT developers on the [Gitter chat](https://gitter.im/ssec/sift). They may be able to help guide you on how to add the feature.
 
 ## Developer Installation
 
