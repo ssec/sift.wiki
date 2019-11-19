@@ -16,11 +16,6 @@ Table of Contents
 8. [Testing](testing)
 9. [Vocabulary](architectural-vocabulary)
 
-CSPOV? huh?
------------
-
-You may see the term CSPOV around this project. This is because CSPOV was the working title for SIFT.
-
 Purpose
 -------
 
