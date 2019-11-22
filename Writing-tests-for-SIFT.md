@@ -1,0 +1,12 @@
+# Writing tests for SIFT
+SIFT uses [pytest](http://pytest.org/en/latest/) as its testing framework and also Travis CI. All tests should go under `uwsift/tests` and should be named `test_<name_of_file_under_test>.py`. Any multi-file fixtures should be placed in `conftest.py`.
+
+## Testing the GUI
+To test interactions with the SIFT GUI, you can use [pytest-qt](https://pytest-qt.readthedocs.io/en/latest/intro.html), which is a pytest plugin that provides a fixture that makes it easy to interact with a dialog window. Examples of using this fixture can be found in the pytest-qt documentation or in [SIFT](https://github.com/ssec/sift/blob/master/uwsift/tests/view/test_export_image.py#L223). A couple of things to note:
+* The window that you're testing must be in focus for qtbot to act on it. You can ensure the window is in focus by calling `window.raise_()` and `window.activateWindow()` (example of this found [here](https://github.com/ssec/sift/blob/master/uwsift/tests/conftest.py#L14))
+* Do not create an instance of the main SIFT window. There is a fixture of the main window provided in `conftest.py` that you should use instead.
+
+## Things to note
+* Mocking in the pytest framework can be done with [monkeypatching](https://docs.pytest.org/en/latest/monkeypatch.html), but [pytest-mock](https://github.com/pytest-dev/pytest-mock) (pytest plugin that wraps mock) can be used if more robust mock functionality is needed 
+* Coverage for functions decorated with `@jit` does not work, so in order to get an accurate coverage value, you should run the test once with `@jit` and then once without `@jit` by calling `my_function.pyfunc` instead
+    * An example of this is found in [test_tile_calculator.py](https://github.com/ssec/sift/blob/master/uwsift/tests/view/test_tile_calculator.py#L21). There is a fixture that runs tests once with functions with `@jit` enabled and once again with the original python functions
