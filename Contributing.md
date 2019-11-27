@@ -85,7 +85,17 @@ make html
 
 You can then open the `build/html/index.html` file in your preferred browser to preview the website.
 
+## Additional Satpy Readers
+
+Starting with SIFT 1.1 Satpy is used for reading all input data files. By default SIFT limits the available readers to avoid unsupported data formats and other unexpected behavior. To customize the readers used you can specify the `UWSIFT_DATA_READING__READERS` environment variables (not the last specified has two underscores). You can set it to a list of readers. For example:
+
+```bash
+export UWSIFT_DATA_READING_READERS = "['abi_l1b', 'ami_l1b']"
+```
+
 ## Developer Workflow
+
+TODO: This section was written before SIFT 1.1. A lot has changed since this was originally written and may be partially incorrect. It will be updated in the future.
 
 - Fork ssec/sift project on github. Point your working copy at that clone.
   + Suggest using 'upstream' remote to ssec/sift, 'origin' to yourgithubuser/sift. 
@@ -102,8 +112,7 @@ You can then open the `build/html/index.html` file in your preferred browser to 
 - Communicate with other devs through Github PR interface, and Gitter.im as needed.
 - See the [Testing](testing) page for information on sample data and common test cases.
 
-Windows Virtual Machine
------------------------
+## Windows Virtual Machine
 
 If you do not develop on a Windows machine there is a VMWare Virtual Machine available by connecting to `cifs://beans/Users$/davidh/Data/Machines/` via Finder's Connect to Server or other CIFS supported mounting solution. Once you open the virtual machine in VMWare you should be able to activate and update the sift package with the following commands:
 
