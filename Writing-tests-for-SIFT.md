@@ -1,5 +1,8 @@
 # Writing tests for SIFT
+
 SIFT uses [pytest](http://pytest.org/en/latest/) as its testing framework and also Travis CI. All tests should go under `uwsift/tests` and should be named `test_<name_of_file_under_test>.py`. Any multi-file fixtures should be placed in `conftest.py`.
+
+The below sections provide guidelines and gotchas for writing tests for SIFT. If you have any remaining questions you can create a GitHub issue or talk to the developers on [Gitter](https://gitter.im/ssec/sift).
 
 ## Testing the GUI
 To test interactions with the SIFT GUI, you can use [pytest-qt](https://pytest-qt.readthedocs.io/en/latest/intro.html), which is a pytest plugin that provides a fixture that makes it easy to interact with a dialog window. Examples of using this fixture can be found in the pytest-qt documentation or in [SIFT](https://github.com/ssec/sift/blob/master/uwsift/tests/view/test_export_image.py#L223). A couple of things to note:
