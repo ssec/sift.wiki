@@ -29,7 +29,7 @@ by creating a new environment with the stable version of SIFT installed.
 Next we will need to uninstall the conda package of SIFT:
 
 ```bash
-conda uninstall -f uwsift
+conda uninstall --force uwsift
 ```
 
 This will force `uwsift` to be uninstalled without uninstalling its
