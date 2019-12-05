@@ -93,6 +93,10 @@ Starting with SIFT 1.1 Satpy is used for reading all input data files. By defaul
 export UWSIFT_DATA_READING_READERS = "['abi_l1b', 'ami_l1b']"
 ```
 
+## Writing Tests
+
+All bug fixes and features contributed to SIFT should have an associated test. Writing tests for an application as complex as SIFT (multithreaded data loading, PyQt GUI framework, OpenGL visualization, etc) can be difficult. We've gathered some of our lessons learned in writing tests for SIFT in the [Writing tests for SIFT](https://github.com/ssec/sift/wiki/Writing-tests-for-SIFT) document.
+
 ## Developer Workflow
 
 TODO: This section was written before SIFT 1.1. A lot has changed since this was originally written and may be partially incorrect. It will be updated in the future.
