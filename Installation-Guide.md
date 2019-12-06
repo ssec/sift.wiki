@@ -59,7 +59,7 @@ files in a `~/.config/SIFT` directory.
 
 ### Mac/OSX Installer
 
-SIFT is available as an all-in-one `.dmg` application. It can be downloaded from out FTP server [here](ftp.ssec.wisc.edu/pub/sift/dist). Once downloaded, double clicking on the `.dmg` file should extract the files and present a window with the `.app` application. Drag this your `Applications` folder. Due to Apple application signing restrictions, SIFT must first be run by right clicking on the application icon and choose "Open". After the first time, SIFT can be double clicked like any normal application or added to your Dock.
+SIFT is available as an all-in-one `.dmg` application. It can be downloaded from out FTP server [here](ftp://ftp.ssec.wisc.edu/pub/sift/dist). Once downloaded, double clicking on the `.dmg` file should extract the files and present a window with the `.app` application. Drag this your `Applications` folder. Due to Apple application signing restrictions, SIFT must first be run by right clicking on the application icon and choose "Open". After the first time, SIFT can be double clicked like any normal application or added to your Dock.
 
 SIFT will cache files in a `~/Library/Caches/SIFT` directory and configuration
 files in a `~/Library/Application Support/SIFT` directory.
