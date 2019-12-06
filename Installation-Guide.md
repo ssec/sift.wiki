@@ -32,7 +32,7 @@ SIFT is available as an executable installer for Windows 7 and above with all de
 
 The workspace can be deleted to recover disk space, though it is used by the File > Open from Cache... and File > Open Recent commands to speed up recently-used layer loading considerably.
 
-The installer (.exe) can be downloaded from our FTP server [here](ftp.ssec.wisc.edu/pub/sift/dist).
+The installer (.exe) can be downloaded from our FTP server [here](ftp://ftp.ssec.wisc.edu/pub/sift/dist).
 
 Note that by default SIFT caches files in a "workspace" located
 at the user's
@@ -42,7 +42,7 @@ Configuration files for the application are stored in the user's
 
 ### Linux Installer
 
-SIFT is available as an all-in-one tarball (.tar.gz) for CentOS 7+ systems. It can be downloaded from our FTP server [here](ftp.ssec.wisc.edu/pub/sift/dist). Once downloaded the files must be extracted:
+SIFT is available as an all-in-one tarball (.tar.gz) for CentOS 7+ systems. It can be downloaded from our FTP server [here](ftp://ftp.ssec.wisc.edu/pub/sift/dist). Once downloaded the files must be extracted:
 
     tar -xzf SIFT_1.0.0.tar.gz
 
