@@ -16,5 +16,8 @@ To test interactions with the SIFT GUI, you can use [pytest-qt](https://pytest-q
 * If you're running the tests on your local machine, do not click anywhere else while the tests are running. Some tests require that the SIFT GUI is in focus, otherwise they'll fail.
 
 ## Running the tests
-All tests can be run using the command `pytest path/to/uwsift`. A specific test directory or file can be run using `pytest path/to/test`. The packages required to run the tests are pytest and pytest-qt in addition to SIFT's dependencies. You can install the packages with:
-`conda install pytest pytest-qt`
+All tests can be run using the command `pytest path/to/uwsift`. A specific test directory or file can be run using `pytest path/to/test`. The packages required to run the tests can be installed from conda with:
+
+```bash
+conda install pytest pytest-qt pytest-mock
+```
