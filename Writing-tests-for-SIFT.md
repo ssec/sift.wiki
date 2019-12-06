@@ -10,6 +10,11 @@ To test interactions with the SIFT GUI, you can use [pytest-qt](https://pytest-q
 * Do not create an instance of the main SIFT window. There is a fixture of the main window provided in `conftest.py` that you should use instead.
 
 ## Things to note
-* Mocking in the pytest framework can be done with [monkeypatching](https://docs.pytest.org/en/latest/monkeypatch.html), but [pytest-mock](https://github.com/pytest-dev/pytest-mock) (pytest plugin that wraps mock) can be used if more robust mock functionality is needed 
-* Coverage for functions decorated with `@jit` does not work, so in order to get an accurate coverage value, you should run the test once with `@jit` and then once without `@jit` by calling `my_function.pyfunc` instead
+* Mocking in the pytest framework can be done with [monkeypatching](https://docs.pytest.org/en/latest/monkeypatch.html), but [pytest-mock](https://github.com/pytest-dev/pytest-mock) (pytest plugin that wraps mock) can be used if more robust mock functionality is needed. 
+* Coverage for functions decorated with `@jit` does not work, so in order to get an accurate coverage value, you should run the test once with `@jit` and then once without `@jit` by calling `my_function.pyfunc` instead.
     * An example of this is found in [test_tile_calculator.py](https://github.com/ssec/sift/blob/master/uwsift/tests/view/test_tile_calculator.py#L21). There is a fixture that runs tests once with functions with `@jit` enabled and once again with the original python functions
+* If you're running the tests on your local machine, do not click anywhere else while the tests are running. Some tests require that the SIFT GUI is in focus, otherwise they'll fail.
+
+## Running the tests
+All tests can be run using the command `pytest path/to/uwsift`. A specific test directory or file can be run using `pytest path/to/test`. The packages required to run the tests are pytest and pytest-qt in addition to SIFT's dependencies. You can install the packages with:
+`conda install pytest pytest-qt`
