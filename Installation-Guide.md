@@ -119,6 +119,8 @@ To run the normal SIFT GUI run the following from the command line:
 python -m uwsift
 ```
 
+Note that if running from a conda environment, the environment *must* be activated before running the above command.
+
 Append the `-h` flag to the above call to see the available command line
 options. The python library will cache data and store application settings
 in the same locations that the application installations do (see above).
