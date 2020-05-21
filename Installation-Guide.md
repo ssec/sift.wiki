@@ -26,29 +26,27 @@ Here's what to expect from the 1.0 series SIFT:
 
 ## Application and Bundle Installation
 
-### Windows Installer
+### Windows Bundle
 
-SIFT is available as an executable installer for Windows 7 and above with all dependencies provided. It will create a Start menu entry, and a workspace cache directory in your user folder. 
+Starting with version 1.1.2 SIFT is now distributed as a compressed `.zip` archive with all dependencies provided internally. The bundle (.zip) can be downloaded from our FTP server [here](ftp://ftp.ssec.wisc.edu/pub/sift/dist).
 
-The workspace can be deleted to recover disk space, though it is used by the File > Open from Cache... and File > Open Recent commands to speed up recently-used layer loading considerably.
-
-The installer (.exe) can be downloaded from our FTP server [here](ftp://ftp.ssec.wisc.edu/pub/sift/dist).
-
-Note that by default SIFT caches files in a "workspace" located
+By default SIFT caches files in a "workspace" located
 at the user's
 `/Users/<User>/AppData/Local/CIMSS-SSEC/SIFT/Cache/workspace` directory.
 Configuration files for the application are stored in the user's
 `/Users/<User>/AppData/Roaming/CIMSS-SSEC/SIFT/settings` directory.
 
-### Linux Installer
+Note that prior to version 1.1.2 SIFT was released with a Windows Installer Wizard to ease installation. This wizard has been removed due to complications maintaining it.
+
+### Linux Bundle
 
 SIFT is available as an all-in-one tarball (.tar.gz) for CentOS 7+ systems. It can be downloaded from our FTP server [here](ftp://ftp.ssec.wisc.edu/pub/sift/dist). Once downloaded the files must be extracted:
 
-    tar -xzf SIFT_1.0.0.tar.gz
+    tar -xzf SIFT_1.1.2.tar.gz
 
 This will create a `SIFT` directory. SIFT can then be run by doing:
 
-    SIFT/SIFT
+    SIFT/SIFT.sh
 
 Adding a `-h` will show the available command line options, but the defaults should work in most cases.
 
@@ -57,12 +55,16 @@ If SIFT will not start please ensure that the `LD_LIBRARY_PATH` environment vari
 SIFT will cache files in a `~/.cache/SIFT` directory and configuration
 files in a `~/.config/SIFT` directory.
 
-### Mac/OSX Installer
+Note: In earlier versions of SIFT the main script was called "SIFT" and not "SIFT.sh".
 
-SIFT is available as an all-in-one `.dmg` application. It can be downloaded from out FTP server [here](ftp://ftp.ssec.wisc.edu/pub/sift/dist). Once downloaded, double clicking on the `.dmg` file should extract the files and present a window with the `.app` application. Drag this your `Applications` folder. Due to Apple application signing restrictions, SIFT must first be run by right clicking on the application icon and choose "Open". After the first time, SIFT can be double clicked like any normal application or added to your Dock.
+### Mac/OSX Bundle
+
+SIFT is available as an all-in-one `.tar.gz` bundle. It can be downloaded from out FTP server [here](ftp://ftp.ssec.wisc.edu/pub/sift/dist). Once downloaded, double clicking on the `.tar.gz` file in Finder should extract the files and create a new folder named "SIFT_X.Y.Z" where "X.Y.Z" is the version of SIFT that was downloaded. Double click this new folder to open it and then double click "SIFT.command" to start SIFT.
 
 SIFT will cache files in a `~/Library/Caches/SIFT` directory and configuration
 files in a `~/Library/Application Support/SIFT` directory.
+
+Note: In earlier versions SIFT was released as a ".dmg" archive that could be installed in Applications. Due to difficulties maintaining this is no longer offered, but is being worked on.
 
 ## Python Package Installation
 
