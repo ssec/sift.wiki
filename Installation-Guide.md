@@ -28,7 +28,7 @@ Here's what to expect from the 1.0 series SIFT:
 
 ### Windows Bundle
 
-SIFT is distributed as a compressed `.zip` archive with all dependencies provided internally. The bundle (.zip) can be downloaded from our FTP server [here](ftp://ftp.ssec.wisc.edu/pub/sift/dist).
+SIFT is distributed as a compressed `.zip` archive with all dependencies provided internally. The bundle (.zip) can be downloaded from our FTP server [here](ftp://ftp.ssec.wisc.edu/pub/sift/dist). Once downloaded and the zip file extracted, the file `SIFT.bat` can be double clicked to start SIFT.
 
 By default SIFT caches files in a "workspace" located
 at the user's
