@@ -1,5 +1,7 @@
 # Writing tests for SIFT
 
+**DEPRECATED**: See https://sift.readthedocs.io/en/latest/index.html
+
 SIFT uses [pytest](http://pytest.org/en/latest/) as its testing framework and also Travis CI. All tests should go under `uwsift/tests` and should be named `test_<name_of_file_under_test>.py`. Any multi-file fixtures should be placed in `conftest.py`.
 
 The below sections provide guidelines and gotchas for writing tests for SIFT. If you have any remaining questions you can create a GitHub issue or talk to the developers on [Gitter](https://gitter.im/ssec/sift).

@@ -1,5 +1,7 @@
 # Installation Guide
 
+**DEPRECATED**: See https://sift.readthedocs.io/en/latest/index.html
+
 The following sections describe how to install SIFT and its dependencies using the Anaconda Python Environment. SIFT  works on Windows, Mac, and Linux, but depends on many complex libraries and relies heavily on GPU (video card) processing via PyOpenGL and vispy which may make installation difficult on some platforms and systems.
 
 SIFT is distributed as an all-in-one application or bundle installation. It can also be installed as a python library called "uwsift". See the below sections for instructions on how to install SIFT.

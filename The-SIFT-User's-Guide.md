@@ -1,3 +1,5 @@
+**Out of Date**: This guide was written for SIFT 1.x and does not properly describe the newer SIFT 2.x application.
+
 The **S**atellite **I**nformation **F**amiliarization **T**ool (**SIFT**) was designed at SSEC/CIMSS to support scientists during forecaster training events. It provides a graphical interface for visualization and basic analysis of geostationary satellite data.
 
 The first thing to do with SIFT: Download the version you wish to use. The latest downloads are available at [this ftp site](ftp://ftp.ssec.wisc.edu/pub/sift/dist/). There are versions for unix (.gz), Apple (.dmg) and Windows (.exe); Grab what you need, and download and expand it. You do not need to compile anything.
