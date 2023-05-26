@@ -1,5 +1,7 @@
 # Contributing
 
+**DEPRECATED**: See https://sift.readthedocs.io/en/latest/index.html
+
 SIFT is an open source project with its core development happening at the Space Science and Engineering Center (SSEC) at the University of Wisconsin - Madison. We welcome all contributions whether they are bug reports, feature requests, bug fixes, new features, or documentation updates.
 
 The sections below will attempt to provide the necessary information for contribution changes to the GitHub repository. Note that some sections below may refer to SSEC-specific resources or may only apply to older versions of SIFT. Please contact the development team if you have any questions.
